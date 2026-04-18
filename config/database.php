@@ -12,7 +12,7 @@ function connectDB() {
         $host = 'sql107.infinityfree.com';
         $dbname = 'if0_41557578_telesante';
         $username = 'if0_41557578';
-        $password = 'Verkys2025bj';
+        $password = '';
     }
 
     try {
